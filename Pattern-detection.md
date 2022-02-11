@@ -1,0 +1,1 @@
+[![Pattern detection](https://yt-embed.herokuapp.com/embed?v=LT2OLod5psA)](http://www.youtube.com/watch?v=LT2OLod5psA)
