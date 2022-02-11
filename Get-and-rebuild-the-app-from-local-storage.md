@@ -1,0 +1,1 @@
+[![Get and rebuild the app from local storage](https://yt-embed.herokuapp.com/embed?v=kQeaTImexJc)](http://www.youtube.com/watch?v=kQeaTImexJc)
