@@ -1,0 +1,1 @@
+[![Get app from device](https://yt-embed.herokuapp.com/embed?v=LU69hJ6bl-8)](http://www.youtube.com/watch?v=LU69hJ6bl-8)
