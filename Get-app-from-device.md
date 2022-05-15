@@ -1,1 +1,1 @@
-[![Get app from device](https://yt-embed.herokuapp.com/embed?v=LU69hJ6bl-8)](http://www.youtube.com/watch?v=LU69hJ6bl-8)
+![from-device](https://user-images.githubusercontent.com/9341546/168489291-ccf5e69a-58f6-4994-8d9d-8d3cf341299a.gif)
